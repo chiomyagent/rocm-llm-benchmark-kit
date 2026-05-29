@@ -1,0 +1,5 @@
+Explain what ROCm is in three bullet points.
+Write a short Python function that chunks text into 512-token windows.
+Summarize the tradeoffs between throughput and latency in LLM serving.
+Draft a deployment checklist for a small LLM inference API.
+Explain LoRA fine-tuning to a machine learning engineer.
